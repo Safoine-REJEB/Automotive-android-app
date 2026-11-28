@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <PubSubClient.h>
 
-const char* WIFI_SSID = "Redmi Note 13";
-const char* WIFI_PASSWORD = "Kappa105";
+const char* WIFI_SSID = "";
+const char* WIFI_PASSWORD = "";
 
 const char* MQTT_BROKER = "broker.hivemq.com";
 const int   MQTT_PORT = 1883;
