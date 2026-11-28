@@ -138,24 +138,3 @@ Automotive-android-app/
     └── images/                # Screenshots and architecture diagram
 ```
 
-If `Boards Side` contains the firmware for both boards, consider reorganizing it into clearly named subfolders such as `firmware/cc3200/` and `firmware/esp32/`, then document each board's toolchain, wiring, pin assignments, and flashing steps. Keep the actual source folders intact when moving them.
-
-## Suggested Next Improvements
-
-- Add a short demonstration video or GIF showing the app communicating with the physical boards.
-- Document the wiring, pin assignments, firmware build process, and board setup.
-- Move MQTT connection handling and broker configuration into a reusable component rather than duplicating it across Activities.
-- Move broker credentials and environment-specific settings out of source code.
-- Add tests for MQTT payload handling and UI state updates.
-- Clarify which controls are fully connected to hardware; in particular, complete or clearly label the light-control integration.
-
-## Project Information
-
-- **Institution:** Deggendorf Institute of Technology (THD)
-- **Presentation date:** 1 July 2026
-- **Supervisor:** Prof. Dr.-Ing. Götz Winterfeldt
-- **Author:** Safoine Rejeb
-
----
-
-*This README describes the Android source and the architecture shown in the accompanying project presentation. Hardware behavior should be verified against the current board firmware before relying on it.*
