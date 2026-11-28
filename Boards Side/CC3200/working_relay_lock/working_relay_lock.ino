@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <PubSubClient.h>
 
-char ssid[] = "Redmi Note 13";
-char password[] = "Kappa105";
+char ssid[] = "";
+char password[] = "";
 
 char mqttServer[] = "broker.hivemq.com";
 int mqttPort = 1883;
